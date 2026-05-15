@@ -33,7 +33,7 @@ const elBike = document.querySelector(".bike-img")
 const elPre = document.querySelector(".pre")
 const elNext = document.querySelector(".next")
 
-let total = 16
+let total = 15
 let counter = 1
 
 function updateUrl() {
