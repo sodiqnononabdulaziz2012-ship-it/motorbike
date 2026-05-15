@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(./back.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.site-header {
+    padding: 28px 0 100px;
+}
+
+.header__wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.header__logo {
+    margin-right: auto;
+}
+
+.header__actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.lupa {
+    width: 20px;
+    height: 20px;
+    background-image: url(./lupa.svg);
+    background-color: transparent;
+    border: none;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.uch {
+    background: transparent;
+    border: none;
+    color: white;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.bike-wrapper {
+    position: relative;
+    text-align: center;
+}
+
+.bike-img {
+    width: 800px;
+    max-width: 100%;
+}
+
+.controls {
+    position: absolute;
+    right: -120px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.next {
+    width: 80px;
+    height: 50px;
+    font-size: 18px;
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.footer {
+    border-top: 3px solid white;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+.footer__list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    list-style: none;
+}
+
+.footer__view {
+    width: 125px;
+    height: 50px;
+    background: #DB2423;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.footer__title {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.footer__desc {
+    color: white;
+    font-size: 18px;
+}
